@@ -2,6 +2,12 @@
 
 A completely standalone, zero-Wi-Fi-router ranging setup using two **Classic ESP32** boards communicating directly over **ESP-NOW**, with live distance, RSSI, signal bar, and link RTT shown on a **0.96" SSD1306 I²C OLED** attached to the Beacon.
 
+
+## Hardware 
+- esp32-s3
+- esp32 mini-devkit
+- adafruit oled 0.96'
+
 ## Project Structure
 
 ```text
